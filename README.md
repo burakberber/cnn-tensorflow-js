@@ -26,4 +26,10 @@ The demo trains on 5,500 examples and uses 1,000 examples from the test split fo
 
 After training, open the **Evaluation** tab in tfjs-vis. **Accuracy** shows how often the model recognizes each digit correctly. The **Confusion Matrix** shows which digits it mixes up.
 
+### Why the two views can differ
+
+Each view calls `doPrediction()` separately. Each call takes the next 500 images from the shuffled test set, so the two views cover different images. For example, the proportion of correctly classified sevens in the matrix can differ from the accuracy shown for **Seven**.
+
+To compare the views on identical inputs, call `doPrediction()` once and pass the same labels and predictions to both metrics before disposing of the tensors.
+
 burakberber
