@@ -2,6 +2,10 @@
 
 This browser demo trains a convolutional neural network (CNN) to recognize handwritten digits from the MNIST dataset using TensorFlow.js.
 
+## Data science with TensorFlow.js
+
+[Compare two example batches](https://burakberber.github.io/tensorflow-js.html) to see how a different sample changes per-class recall. The example uses synthetic counts so you can follow the calculation without training the model.
+
 ## Run locally
 
 From the repository root, start a local server with Python 3:
