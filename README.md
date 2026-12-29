@@ -1,30 +1,17 @@
 # cnn-tensorflow-js
-CNNs usage with tensorflow.js, an example for handwritten data and recognition by cnn
-'categoricalCrossentropy' added for optimizer and loss function
 
+This browser demo trains a convolutional neural network (CNN) to recognize handwritten digits from the MNIST dataset using TensorFlow.js.
 
+## Training
 
+Each input is a 28 × 28 grayscale image. Its one-hot label identifies the correct digit from 0 to 9.
 
+[script.js](./script.js) uses Adam (`tf.train.adam()`) to update the model weights. The loss function, `categoricalCrossentropy`, measures how well the predicted probabilities match the labels.
 
+The demo trains on 5,500 examples and uses 1,000 examples from the test split for validation. Compare the training and validation curves in **Model Training** to see how well the model generalizes.
 
+## Evaluation
 
-RESULTS : *****
+After training, open the **Evaluation** tab in tfjs-vis. **Accuracy** shows how often the model recognizes each digit correctly. The **Confusion Matrix** shows which digits it mixes up.
 
-Predicting categories for input data is called a classification task.
-
-Classification tasks require an appropriate data representation for the labels
-
-Common representations of labels include one-hot encoding of categories
-Prepare your data:
-
-It is useful to keep some data aside that the model never sees during training that you can use to evaluate the model. This is called the validation set.
-Build and run your model:
-
-Convolutional models have been shown to perform well on image tasks.
-Classification problems usually use categorical cross entropy for their loss functions.
-Monitor training to see whether the loss is going down and accuracy is going up.
-Evaluate your model
-
-Decide on some way to evaluate your model once it's trained to see how well it is doing on the initial problem you wanted to solve.
-Per class accuracy and confusion matrices can give you a finer breakdown of model performance than just overall accuracy.
 burakberber
